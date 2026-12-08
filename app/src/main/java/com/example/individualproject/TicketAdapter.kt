@@ -52,7 +52,8 @@ class TicketAdapter :
         holder.session.text = "Время: ${ticket.sessionTime}"
         holder.seat.text = "Место: ${ticket.seat}"
         holder.price.text = "Стоимость: ${ticket.price} ₽"
-        holder.date.text = "Дата покупки: ${ticket.purchaseDate}"
+        holder.date.text =
+            "Покупка №${ticket.purchaseId} · ${ticket.purchaseDate}"
     }
 
     override fun getItemCount(): Int {
